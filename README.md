@@ -1,5 +1,6 @@
 # toy-docs
 Toy-docs is a project that explores the Capability to interact with a document or pdf file using LLMs
+This explore's the RAG Capability by chunking a pdf file using embedding and capabilities of vector searching
 
 ## Prerequisites
 ### Setup of olamma 
